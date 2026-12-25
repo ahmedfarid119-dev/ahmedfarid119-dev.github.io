@@ -107,20 +107,33 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     overflow-x: clip;
     max-width: 100%;
   }
-  .service-arrow-btn .elementor-icon-wrapper,
-.service-arrow-btn .elementor-icon {
-  display: inline-flex !important;
+.service-arrow-btn {
+  width: 46px !important;
+  height: 46px !important;
+  display: flex !important;
   align-items: center !important;
   justify-content: center !important;
+  padding: 0 !important;
+}
+
+.service-arrow-btn .elementor-widget-container,
+.service-arrow-btn .elementor-icon-wrapper,
+.service-arrow-btn .elementor-icon {
+  width: 100% !important;
+  height: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
   padding: 0 !important;
   line-height: 1 !important;
 }
 
 .service-arrow-btn .elementor-icon svg,
 .service-arrow-btn .elementor-icon i {
-  margin: 0 !important;
   display: block !important;
-  vertical-align: middle !important;
+  margin: 0 !important;
+}
 }
 </style>
 </head>
